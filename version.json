@@ -2,8 +2,8 @@
   "schema": 1,
   "channels": {
     "stable": {
-      "version": "0.0.1",
-      "updated_at": "2026-12-08T17:03:36Z"
+      "version": "0.0.2",
+      "updated_at": "2026-12-08T19:00:08Z"
     },
     "beta": {
       "version": "1.0.0",
